@@ -1,0 +1,28 @@
+# Laravel
+/vendor/
+/node_modules/
+/public/storage/
+/.env
+/.env.*.php
+
+# Laravel Echo
+/public/js/laravel-echo.*.js
+
+# npm
+package-lock.json
+
+# Logs
+storage/*.log
+
+# Cache
+/storage/framework/cache/data/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+
+# IDE
+.idea/
+.vscode/
+
+# Vue
+/dist/
+/.nuxt/
